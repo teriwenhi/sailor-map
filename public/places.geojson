@@ -1,0 +1,75 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.75015, 35.65974] },
+      "properties": {
+        "id": "spot_001",
+        "name": "Five Sailor Guardians - Blue",
+        "station": "Onarimon Station",
+        "description": "In front of Minato Library."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.74587, 35.66106] },
+      "properties": {
+        "id": "spot_002",
+        "name": "Five Sailor Guardians - Green",
+        "station": "Kamiyachō Station",
+        "description": "Next to Shiba Water Supply Station Park."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.73465, 35.66056] },
+      "properties": {
+        "id": "spot_003",
+        "name": "Five Sailor Guardians - Red",
+        "station": "Roppongi Station",
+        "description": "In front of the entrance of Toyo Eiwa Girls' Elementary School."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.73681, 35.65538] },
+      "properties": {
+        "id": "spot_004",
+        "name": "Sailor Moon and Tuxedo Mask",
+        "station": "Azabu Juban Station",
+        "description": "Exit 4 of Azabu Juban Station."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.74696, 35.64725] },
+      "properties": {
+        "id": "spot_005",
+        "name": "Five Sailor Guardians - Yellow",
+        "station": "Tamachi Station",
+        "description": "The entrance of Keio Nakadori."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.72893, 35.66557] },
+      "properties": {
+        "id": "spot_006",
+        "name": "Ten Sailor Guardians - Purple",
+        "station": "Roppongi Station",
+        "description": "In front of the vending machine."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.74058, 35.63611] },
+      "properties": {
+        "id": "spot_007",
+        "name": "Ten Sailor Guardians - Rainbow",
+        "station": "JR Takanawa Gateway Station",
+        "description": "North Ticket Gate of JR Takanawa Gateway Station and follow the stairs leading down and turn right; under the bridge."
+      }
+    }
+  ]
+}
