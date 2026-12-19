@@ -56,7 +56,7 @@ export default function App() {
       map.on('click', 'places-layer', (e) => {
         const feature = e.features[0];
         const [lng, lat] = feature.geometry.coordinates;
-        const { name, station, description } = feature.properties;
+        const { name, station, description, image } = feature.properties;
 
         const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
 
@@ -66,6 +66,7 @@ export default function App() {
             <div style="font-family: system-ui, sans-serif; min-width: 160px;">
               <small style="color: #666; text-transform: uppercase;">${station || 'Place'}</small>
               <h3 style="margin: 4px 0;">${name}</h3>
+              ${image ? `<img src="${image}" alt="${name}" style="max-width: 100%; height: auto; margin-bottom: 8px;" />` : ''}
               <p style="margin: 0 0 8px; font-size: 13px;">${description || ''}</p>
               <a href="${directionsUrl}" target="_blank" rel="noopener noreferrer"
                  style="color: #1d4ed8; font-weight: 600; text-decoration: none;">
